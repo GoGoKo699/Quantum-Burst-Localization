@@ -1,0 +1,16 @@
+# Finding an unknown burst on a quantum ring
+
+Exact localization of a weak burst in a cyclic qubit train reveals a resonance at one third of the sites when the two state directions are unknown.
+
+The input is one product train with two unknown pure states and a known overlap. The detector may act jointly and must never give a wrong location. The width comparison covers exact one third and diverging sublinear offsets. Fixed finite offsets and bounded-error localization remain separate questions.
+
+## Questions
+
+- [How is the receiver constructed without calibration?](science/receiver.md) Separate spin sectors, compute their overlap sequences and build the conclusive measurement.
+- [Why does the width affect the leading coefficient?](science/resonance.md) Locate the minimizing frequencies and control the spin tail at fixed total contrast.
+- [Which experiments or analytic limits are checked?](verification/README.md)
+- [How does this differ from earlier results?](references/related-work.md)
+- [Where are the primary sources?](references/bibliography.md)
+- [Which prerequisites lead to the proof?](learning/README.md) The 30 milestones are ordered by dependency.
+- [How do the textbook definitions translate?](learning/bridge.md)
+- [Where should I start?](README.md)
