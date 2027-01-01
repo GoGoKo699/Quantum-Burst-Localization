@@ -195,3 +195,9 @@ width sequences from fixed offsets.
 Prerequisites — M20, M29 · [The one-third resonance](../science/resonance.md)
 
 [Proof route](../science/README.md) · [Main page](../README.md)
+
+## Which burst lengths protect an unambiguous locator?
+
+At filling 2/5, draw the fifth roots of unity. None sits at −1. At 1/4 the fourth roots include −1. Compare the smallest Fourier weight in these two cases before moving the burst boundary.
+
+[Follow the argument](../science/rational-width.md) · [Check the example](../verification/check_rational_width.py)

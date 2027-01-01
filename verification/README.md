@@ -34,3 +34,7 @@ checks alone cannot control all spins or frequencies.
 
 [Scientific overview](../science/README.md) · [Learning map](../learning/README.md)
 · [Main page](../README.md)
+
+## Which burst lengths protect an unambiguous locator?
+
+From the project root run `python3 verification/check_rational_width.py` with assertions enabled. Expect `OK` on the final line. The [derivation](../science/rational-width.md) explains the finite example and its limits.

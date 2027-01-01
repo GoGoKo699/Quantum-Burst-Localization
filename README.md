@@ -27,6 +27,12 @@ coefficient of its overlap sequence. For a burst of exactly one third of the rin
 frequency grid cannot attain the worst phase in even spin deficits. Moving the edge
 by a diverging sublinear number of sites removes this protection.
 
+## Which burst lengths protect an unambiguous locator?
+
+At exact rational filling below one half, odd reduced denominators alone give an extra limiting blind burst-detection probability over a diverging sublinear detuning.
+
+[Derivation](science/rational-width.md) · [Worked connection](learning/README.md) · [Finite check](verification/check_rational_width.py)
+
 ## Reading routes
 
 - [Scientific overview](science/README.md) and [principal result](science/receiver.md)

@@ -21,3 +21,7 @@ localization remain separate questions.
 
 [Worked example](../learning/bridge.md) · [Earlier work](../references/README.md) ·
 [Finite checks](../verification/README.md) · [Overview](../README.md)
+
+## [Which burst lengths protect an unambiguous locator?](rational-width.md)
+
+At exact rational filling below one half, odd reduced denominators alone give an extra limiting blind burst-detection probability over a diverging sublinear detuning.

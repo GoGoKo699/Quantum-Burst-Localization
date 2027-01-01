@@ -14,3 +14,6 @@ The input is one product train with two unknown pure states and a known overlap.
 - [Which prerequisites lead to the proof?](learning/README.md) The 30 milestones are ordered by dependency.
 - [How do the textbook definitions translate?](learning/bridge.md)
 - [Where should I start?](README.md)
+
+Which burst lengths protect an unambiguous locator?
+At exact rational filling below one half, odd reduced denominators alone give an extra limiting blind burst-detection probability over a diverging sublinear detuning. See science/rational-width.md for the assumptions and proof, learning/README.md for the intuition and verification/check_rational_width.py for the finite check.
